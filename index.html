@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Catálogo de Imóveis — Lançamentos no Rio de Janeiro | Thiago Carvalho, corretor">
+<meta property="og:description" content="78 empreendimentos na Zona Sul, Barra, Recreio e Centro. Veja fotos, preços e fale direto com o corretor no WhatsApp. Sem cadastro.">
+<meta property="og:image" content="https://lancamentoscarvalhoimoveis-sudo.github.io/catalogo-de-imoveis/og-catalogo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://velvety-chaja-b3e015.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="og-catalogo.jpg">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Catálogo de lançamentos e apartamentos à venda no Rio de Janeiro — Zona Sul, Barra da Tijuca, Recreio e Centro. Studios, 1, 2, 3 e 4 quartos com Thiago Carvalho, corretor CRECI-RJ 112064." />
+    <link rel="icon" href="data:," />
+    <title>Catálogo de Imóveis — Lançamentos no Rio de Janeiro | Thiago Carvalho, corretor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#F7F4EE; --surface:#FFFDF8; --surface2:#EFE9DC; --sand:#E6DDCB;
+        --ink:#1D1B18; --ink2:#5C564C; --line:#DDD3BE;
+        --gold:#B08D4A; --bronze:#7A5C33; --blue:#2F6DB3;
+        --amber-bg:#FBF0D3; --amber-ink:#7A5200; --amber-line:#E3C878;
+        --wa:#128C4B; --wa-ink:#FFFFFF;
+        --shadow:0 10px 30px rgba(29,27,24,.10);
+        --radius:14px;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#171410; --surface:#221D17; --surface2:#2A241C; --sand:#3A332A;
+          --ink:#F2EDE2; --ink2:#C4BBA9; --line:#453B2D;
+          --gold:#C9A45C; --bronze:#D8BC82; --blue:#7FB0E4;
+          --amber-bg:#3D3112; --amber-ink:#F3CE7E; --amber-line:#8A6D2F;
+          --wa:#1DB954; --wa-ink:#0E2417;
+          --shadow:0 10px 30px rgba(0,0,0,.45);
+        }
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;font-size:16px;line-height:1.55}
+      h1,h2,h3,.serif{font-family:"Marcellus",Georgia,serif;font-weight:400;letter-spacing:.01em}
+      img{display:block;max-width:100%}
+      button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+      a{color:var(--blue)}
+      .wrap{max-width:1240px;margin:0 auto;padding:0 36px}
+      @media(max-width:700px){.wrap{padding:0 28px}}
+
+      /* ---------- Hero ---------- */
+      .hero{position:relative;min-height:480px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+      .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+      @media(max-width:700px){
+        .hero{display:block;min-height:0;background:#161310}
+        .hero picture{display:block}
+        .hero img.bg{position:relative;inset:auto;width:100%;height:clamp(340px,56svh,460px);object-fit:cover;object-position:50% 50%}
+        .hero::after{height:clamp(340px,56svh,460px);background:linear-gradient(180deg,rgba(15,12,8,.22) 0%,rgba(15,12,8,0) 42%,rgba(15,12,8,0) 76%,#161310 100%)}
+        .hero-in{padding-top:20px;padding-bottom:36px}
+      }
+      .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,12,8,.28) 0%,rgba(15,12,8,.06) 38%,rgba(15,12,8,.72) 100%)}
+      .hero-in{position:relative;z-index:2;width:100%;padding-top:110px;padding-bottom:44px}
+      .hero .kicker{font-size:.8rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#EBD9AC;margin:0 0 12px}
+      .hero-profile{display:flex;align-items:center;gap:14px;margin:0 0 18px}
+      .hero-profile .avatar{width:74px;height:74px;border-radius:50%;object-fit:cover;object-position:center 22%;border:3px solid var(--gold);box-shadow:0 8px 22px rgba(0,0,0,.38);flex:0 0 auto;background:var(--surface2)}
+      .hero-profile .kicker{margin:0;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+      @media(max-width:560px){.hero-profile{gap:12px}.hero-profile .avatar{width:62px;height:62px;border-width:2.5px}}
+      .hero h1{font-size:clamp(2.1rem,5.4vw,3.6rem);line-height:1.08;margin:0 0 14px;max-width:17ch}
+      .hero p.lead{margin:0 0 26px;max-width:56ch;font-size:1.05rem;color:#F4EFE4}
+      .hero-search{display:flex;gap:10px;flex-wrap:wrap;max-width:720px}
+      .hero-search input{flex:1 1 260px;border:0;border-radius:999px;padding:14px 22px;font:inherit;font-size:1rem;background:rgba(255,253,248,.97);color:#1D1B18;min-height:52px}
+      .hero-search button{border:0;border-radius:999px;padding:14px 28px;font:inherit;font-weight:800;background:var(--gold);color:#fff;cursor:pointer;min-height:52px}
+      .hero-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;font-size:.92rem;color:#EFE7D2}
+      .hero-stats b{display:block;font-family:"Marcellus",serif;font-size:1.5rem;color:#fff;line-height:1.1}
+      .hero-insta{display:inline-flex;align-items:center;gap:10px;background:rgba(255,253,248,.96);color:#1D1B18;text-decoration:none;font-weight:800;font-size:.98rem;padding:11px 18px 11px 14px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.22);margin:0 0 22px;min-height:48px;border:1px solid rgba(255,255,255,.7)}
+      .hero-insta svg{flex:0 0 auto;color:#B08D4A}
+      .hero-insta .handle{color:#1D1B18}
+      .hero-insta .cta{color:#7A5C33;font-weight:800}
+      .hero-insta:hover{filter:brightness(1.03);transform:translateY(-1px)}
+      @media(max-width:560px){.hero-insta{font-size:.9rem;padding:10px 14px 10px 12px;max-width:100%;flex-wrap:wrap;row-gap:2px}}
+
+      /* ---------- Sections ---------- */
+      section{padding:56px 0 8px}
+      .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+      .sec-head h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:0}
+      .sec-head p{margin:4px 0 0;color:var(--ink2);max-width:64ch}
+      .gold-rule{width:56px;height:3px;background:var(--gold);border-radius:2px;margin:14px 0 6px}
+
+      /* ---------- Filters ---------- */
+      .filters{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 0}
+      .filters .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+      .filters select,.filters input[type="search"]{font:inherit;font-size:.95rem;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink)}
+      .filters input[type="search"]{flex:1 1 200px}
+      .filters select{flex:0 1 auto;max-width:100%}
+      .filters .count{margin-left:auto;font-size:.9rem;color:var(--ink2);font-weight:600;white-space:nowrap}
+      .btn-clear{border:1px solid var(--line);background:transparent;color:var(--bronze);border-radius:999px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
+      .btn-clear:hover{border-color:var(--gold)}
+
+      /* ---------- Cards ---------- */
+      .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:26px;padding:26px 0 10px}
+      .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;cursor:pointer;transition:transform .18s ease}
+      .card:hover{transform:translateY(-3px)}
+      .card .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--surface2)}
+      .card .ph img{width:100%;height:100%;object-fit:cover}
+      .badge{position:absolute;top:12px;left:12px;background:var(--gold);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+      .badge.status{background:rgba(29,27,24,.82);letter-spacing:.06em}
+      .badge.pos{left:auto;right:12px}
+      .card .body{padding:20px 24px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+      .card h3{font-size:1.28rem;margin:0;line-height:1.25}
+      .card .seo{font-size:.86rem;color:var(--ink2);margin:0}
+      .card .loc{font-size:.9rem;font-weight:700;color:var(--bronze);margin:0}
+      .specs{display:flex;gap:14px;flex-wrap:wrap;font-size:.88rem;color:var(--ink2);margin-top:2px}
+      .specs span b{color:var(--ink)}
+      .price{margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+      .price .from{font-size:.78rem;color:var(--ink2);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+      .price .val{font-family:"Marcellus",serif;font-size:1.45rem;color:var(--ink)}
+      .confirm{display:inline-block;background:var(--amber-bg);color:var(--amber-ink);border:1px solid var(--amber-line);font-weight:800;font-size:.78rem;letter-spacing:.06em;padding:3px 10px;border-radius:999px;text-transform:uppercase}
+      .price .confirm{font-size:.85rem;padding:5px 12px}
+      .wa-btn{display:flex;align-items:center;justify-content:center;gap:9px;background:var(--wa);color:var(--wa-ink);text-decoration:none;font-weight:800;border-radius:10px;padding:15px 16px;margin-top:12px;font-size:1.02rem;min-height:52px;box-shadow:0 4px 14px rgba(18,140,75,.28)}
+      .wa-btn svg{flex:0 0 auto}
+      .wa-btn:hover{filter:brightness(1.07)}
+      .empty{display:none;text-align:center;padding:56px 28px;color:var(--ink2)}
+      .empty h3{font-size:1.4rem;color:var(--ink);margin:0 0 8px}
+
+      /* ---------- Modal ---------- */
+      .modal-back{position:fixed;inset:0;background:rgba(12,10,7,.62);z-index:60;display:none;align-items:flex-end;justify-content:center}
+      .modal-back.open{display:flex}
+      .modal{background:var(--surface);color:var(--ink);width:100%;max-width:760px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:0 0 28px}
+      @media(min-width:720px){.modal-back{align-items:center}.modal{border-radius:18px}}
+      .modal .ph{position:relative;aspect-ratio:16/9}
+      .modal .ph img{width:100%;height:100%;object-fit:cover}
+      .modal .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(29,27,24,.85);color:#fff;font-size:1.25rem;cursor:pointer}
+      .modal .inner{padding:24px 32px 0}
+      @media(max-width:560px){.modal .inner{padding:22px 28px 0}}
+      .modal h3{font-size:1.7rem;margin:0 0 4px}
+      .modal .seo{color:var(--ink2);font-size:.92rem;margin:0 0 14px}
+      .ficha{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin:8px 0 6px}
+      @media(max-width:560px){.ficha{grid-template-columns:1fr}}
+      .ficha div{padding:9px 0;border-bottom:1px solid var(--line)}
+      .ficha dt{font-size:.74rem;text-transform:uppercase;letter-spacing:.09em;color:var(--ink2);font-weight:800;margin:0 0 2px}
+      .ficha dd{margin:0;font-weight:600}
+      .modal .wa-btn{margin-top:20px}
+      .note{font-size:.85rem;color:var(--ink2);margin-top:14px}
+
+      /* ---------- Table ---------- */
+      .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);margin-top:18px}
+      table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:880px}
+      th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+      th{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--bronze);background:var(--surface2);white-space:nowrap}
+      td.name{font-weight:800;white-space:nowrap}
+      td .confirm{white-space:nowrap}
+      tr:last-child td{border-bottom:0}
+      .legend{display:flex;gap:10px;align-items:center;font-size:.88rem;color:var(--ink2);margin-top:12px;flex-wrap:wrap}
+
+      /* ---------- Bio / footer ---------- */
+      .bio-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+      .bio-text{white-space:pre-line;font-size:1rem;background:var(--surface2);border-radius:10px;padding:18px 20px;margin:14px 0}
+      .btn-copy{border:0;background:var(--gold);color:#fff;font:inherit;font-weight:800;border-radius:999px;padding:12px 24px;cursor:pointer;min-height:48px}
+      .btn-copy.ok{background:var(--wa)}
+      footer{margin-top:64px;border-top:1px solid var(--line);padding:34px 0 110px;color:var(--ink2);font-size:.92rem}
+      footer .cols{display:flex;gap:34px;flex-wrap:wrap;justify-content:space-between}
+      footer b{color:var(--ink)}
+      .foot-wa{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-weight:800}
+      /* ---------- WhatsApp flutuante + como funciona ---------- */
+      .wa-float{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:10px;background:var(--wa);color:var(--wa-ink);text-decoration:none;font-weight:800;font-size:1rem;padding:15px 22px;border-radius:999px;box-shadow:0 10px 28px rgba(10,80,45,.4);min-height:56px}
+      .wa-float:hover{filter:brightness(1.07)}
+      .wa-float small{display:block;font-weight:600;font-size:.74rem;opacity:.92;line-height:1.15}
+      .wa-float .tt{line-height:1.15}
+      @media(max-width:560px){.wa-float{left:20px;right:20px;justify-content:center;padding:15px 18px}}
+      .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;padding:26px 0 4px}
+      .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+      .step .n{font-family:"Marcellus",serif;font-size:1.6rem;color:var(--gold);line-height:1}
+      .step h3{font-size:1.12rem;margin:8px 0 4px}
+      .step p{margin:0;color:var(--ink2);font-size:.94rem}
+      @media (prefers-reduced-motion: reduce){.card{transition:none}html{scroll-behavior:auto}}
+    </style>
+  </head>
+  <body>
+
+    <header class="hero">
+      <picture>
+        <source media="(max-width:700px)" srcset="assets/656b750ceff5.jpg" />
+        <img class="bg" src="assets/9bfdbf966d6f.jpg" alt="Rooftop do Lebleu Signature Studios, no Leblon, de dia: piscina azul bem visível em primeiro plano, vista de cima, com céu bem azul e o mar ao fundo" fetchpriority="high" />
+      </picture>
+      <div class="wrap hero-in">
+        <div class="hero-profile">
+          <img class="avatar" src="assets/1adefcb71ae6.jpg" alt="Foto de Thiago Carvalho, corretor de imóveis no Rio de Janeiro, de blazer azul em ambiente com vista" width="74" height="74" fetchpriority="high" />
+          <p class="kicker">Thiago Carvalho · Corretor de imóveis · CRECI-RJ 112064</p>
+        </div>
+        <a class="hero-insta" href="https://www.instagram.com/corretor.rio" target="_blank" rel="noopener" aria-label="Abrir o Instagram do Thiago Carvalho, @corretor.rio">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span class="handle">@corretor.rio</span>
+          <span class="cta">Seguir no Instagram →</span>
+        </a>
+        <h1>Lançamentos e apartamentos à venda no Rio de Janeiro</h1>
+        <p class="lead">Studios, apartamentos e coberturas na Zona Sul, Barra da Tijuca, Recreio e Centro — direto das incorporadoras, com material completo e visita ao decorado pelo WhatsApp.</p>
+        <form class="hero-search" id="heroSearch">
+          <input type="search" id="heroQ" placeholder="Ex.: apartamento 3 quartos até R$ 2 milhões na Zona Sul" aria-label="Buscar imóvel" />
+          <button type="submit">Buscar</button>
+        </form>
+        <div class="hero-stats">
+          <div><b id="statTotal">78</b> empreendimentos</div>
+          <div><b id="statInc">16</b> incorporadoras</div>
+          <div><b>5</b> regiões</div>
+          <div><b id="statPreco">19</b> com preço conferido na tabela</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="wrap" id="como-funciona" style="padding-top:34px">
+      <div class="sec-head">
+        <div>
+          <h2>Como funciona</h2>
+          <p>Sem cadastro e sem compromisso: você escolhe o imóvel e fala direto com o Thiago no WhatsApp.</p>
+        </div>
+      </div>
+      <div class="gold-rule"></div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3>Escolha o imóvel</h3><p>Use a busca ou os filtros de região, quartos e preço para achar o que combina com você.</p></div>
+        <div class="step"><div class="n">2</div><h3>Toque no botão verde</h3><p>O botão “Falar com o corretor no WhatsApp” já abre a conversa com a mensagem pronta, citando o empreendimento.</p></div>
+        <div class="step"><div class="n">3</div><h3>Receba tudo e agende</h3><p>O Thiago envia book, plantas, tabela de preços e disponibilidade, e agenda sua visita ao decorado.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="destaques">
+      <div class="sec-head">
+        <div>
+          <h2>Lançamentos em destaque</h2>
+          <p>Os lançamentos mais procurados do momento. Preço e metragem conferidos na tabela mais recente aparecem na ficha de cada imóvel; o que ainda aguarda confirmação vem marcado como <span class="confirm">A confirmar</span>.</p>
+        </div>
+      </div>
+      <div class="gold-rule"></div>
+      <div class="grid" id="featuredGrid"></div>
+    </section>
+
+    <div class="filters" id="filtros">
+      <div class="wrap row">
+        <input type="search" id="fQ" placeholder="Buscar por nome, bairro ou construtora…" aria-label="Buscar por nome, bairro ou construtora" />
+        <select id="fRegiao" aria-label="Filtrar por região">
+          <option value="">Todas as regiões</option>
+          <option value="Zona Sul">Zona Sul</option>
+          <option value="Barra/Recreio">Barra / Recreio</option>
+          <option value="Centro">Centro</option>
+          <option value="Zona Norte">Zona Norte</option>
+          <option value="Outras regiões">Outras regiões</option>
+        </select>
+        <select id="fQuartos" aria-label="Filtrar por quartos">
+          <option value="">Quartos: todos</option>
+          <option value="0">Studio</option>
+          <option value="1">1 quarto</option>
+          <option value="2">2 quartos</option>
+          <option value="3">3 quartos</option>
+          <option value="4">4 quartos</option>
+          <option value="cob">Cobertura</option>
+        </select>
+        <select id="fPreco" aria-label="Filtrar por faixa de preço">
+          <option value="">Preço: todas as faixas</option>
+          <option value="0-1000000">Até R$ 1 milhão</option>
+          <option value="1000000-2000000">R$ 1 mi a R$ 2 mi</option>
+          <option value="2000000-3500000">R$ 2 mi a R$ 3,5 mi</option>
+          <option value="3500000-999999999">Acima de R$ 3,5 mi</option>
+        </select>
+        <select id="fStatus" aria-label="Filtrar por status">
+          <option value="">Status: todos</option>
+          <option value="Lançamento">Lançamento</option>
+          <option value="Em obras">Em obras</option>
+          <option value="Pronto">Pronto</option>
+        </select>
+        <select id="fSort" aria-label="Ordenar resultados">
+          <option value="destaque">Ordenar: destaques</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+          <option value="nome">Nome (A–Z)</option>
+        </select>
+        <button class="btn-clear" id="btnClear" type="button">Limpar filtros</button>
+        <span class="count" id="count"></span>
+      </div>
+    </div>
+
+    <section class="wrap" id="catalogo" style="padding-top:10px">
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty">
+        <h3>Nenhum imóvel combina com esses filtros</h3>
+        <p>Limpe os filtros ou fale com o Thiago no WhatsApp — ele busca a opção certa para você nas incorporadoras parceiras.</p>
+        <a class="wa-btn" style="max-width:420px;margin:18px auto 0" href="https://wa.me/5521995747203?text=Ol%C3%A1%20Thiago%2C%20estou%20buscando%20um%20im%C3%B3vel%20no%20Rio%20de%20Janeiro.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener">Falar com o corretor no WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="wrap" id="conferencia">
+      <div class="sec-head">
+        <div>
+          <h2>Lista completa para conferência</h2>
+          <p>Todos os empreendimentos catalogados dos grupos das incorporadoras, Linktrees e Drive. Campos sem tabela vigente ou com divergência entre fontes estão destacados como <span class="confirm">A confirmar</span> — nenhum dado foi estimado.</p>
+        </div>
+      </div>
+      <div class="gold-rule"></div>
+      <div class="tbl-wrap">
+        <table id="tbl">
+          <thead>
+            <tr><th>Empreendimento</th><th>Construtora</th><th>Bairro</th><th>Região</th><th>Tipologias</th><th>Metragem</th><th>Preço a partir de</th><th>Entrega</th><th>Status</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="legend"><span class="confirm">A confirmar</span> dado aguardando a tabela de preços ou o book mais recente da incorporadora. Preços e disponibilidade mudam sem aviso — confirme a unidade no WhatsApp antes de visitar.</p>
+    </section>
+
+    <section class="wrap" id="bio">
+      <div class="sec-head">
+        <div>
+          <h2>Texto curto para a bio do Instagram</h2>
+          <p>Pronto para colar no perfil @corretor.rio, com o link deste catálogo.</p>
+        </div>
+      </div>
+      <div class="gold-rule"></div>
+      <div class="bio-box">
+        <div class="bio-text" id="bioText">🏡 Lançamentos no Rio | Zona Sul · Barra · Centro
+Thiago Carvalho · CRECI-RJ 112064
+📲 Catálogo completo no link abaixo 👇
+💬 Atendimento no WhatsApp (21) 99574-7203</div>
+        <button class="btn-copy" id="btnCopy" type="button">Copiar texto da bio</button>
+        <p class="note">Novos lançamentos que chegarem nos grupos das incorporadoras entram neste catálogo a cada atualização — e o Thiago avisa os interessados pelo WhatsApp e pelo Instagram.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap cols">
+        <div>
+          <b>Thiago Carvalho</b> — Corretor de imóveis · CRECI-RJ 112064<br />
+          Lançamentos na planta e prontos na Zona Sul, Barra da Tijuca, Recreio e Centro do Rio.<br />
+          <a class="foot-wa" href="https://wa.me/5521995747203" target="_blank" rel="noopener">WhatsApp (21) 99574-7203</a>
+        </div>
+        <div>
+          Instagram: <a href="https://www.instagram.com/corretor.rio" target="_blank" rel="noopener">@corretor.rio</a><br />
+          Preços, metragens e disponibilidade conforme as tabelas das incorporadoras, sujeitos a alteração sem aviso.<br />
+          Campos marcados como “A confirmar” aguardam a tabela vigente de cada empreendimento.
+        </div>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/5521995747203?text=Ol%C3%A1%20Thiago%2C%20vi%20seu%20cat%C3%A1logo%20de%20im%C3%B3veis%20e%20quero%20receber%20o%20material%20e%20agendar%20uma%20visita%20ao%20decorado." target="_blank" rel="noopener" aria-label="Falar com o Thiago no WhatsApp">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.95-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.68.31-.23.25-.88.86-.88 2.13 0 1.27.93 2.5 1.06 2.67.13.17 1.83 2.8 4.44 3.92.62.27 1.1.43 1.48.55.62.2 1.19.17 1.64.1.5-.07 1.47-.6 1.79-1.28.31-.68.31-1.27.22-1.39-.09-.12-.23-.19-.48-.32"/></svg>
+      <span class="tt">Falar com o Thiago<small>WhatsApp · responde rápido</small></span>
+    </a>
+
+    <div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-label="Ficha do imóvel">
+      <div class="modal" id="modal"></div>
+    </div>
+
+    <style>
+      .foto-tag{position:absolute;bottom:12px;left:12px;background:rgba(29,27,24,.78);color:#F4EFE4;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:5px 11px;border-radius:999px}
+      .mat-link{display:inline-flex;align-items:center;gap:8px;font-weight:800;margin-top:14px}
+      @media(max-width:760px){
+        .tbl-wrap{overflow-x:visible}
+        table{min-width:0}
+        thead{display:none}
+        table,tbody,tr,td{display:block;width:100%}
+        tr{padding:10px 0;border-bottom:2px solid var(--line)}
+        tr:last-child{border-bottom:0}
+        td{border-bottom:0;padding:5px 18px;overflow-wrap:break-word}
+        td.name{white-space:normal}
+        td::before{content:attr(data-label);display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--bronze);font-weight:800;margin-bottom:1px}
+        td.name{font-size:1.02rem}
+        td.name::before{display:none}
+      }
+    </style>
+    <script>
+    var WA_NUM = "5521995747203";
+    var CONF = "A CONFIRMAR";
+    // Fonte: lista aprovada pelo Thiago em 2026-12-07 (grupos das incorporadoras, Linktrees e Drive).
+    // preco/metragem/entrega null = sem fonte conferida -> exibido como A CONFIRMAR. Nada estimado.
+    var PROPS = [
+      {id:"lebleu", nome:"Lebleu Signature Studios", construtora:"SIG", bairro:"Leblon", regiao:"Zona Sul", endereco:"Av. Bartolomeu Mitre, 204 — Leblon",
+       tipo:"Studio", quartos:[0], metragem:"a partir de 41,68 m²", preco:2300000, entrega:null, status:"Lançamento", feat:true,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Vista aérea da orla do Leblon e de Ipanema", fotoTag:"Foto do bairro", planta:"assets/28837e748114.jpg", material:"https://linktr.ee/pablo.martinez_oficial",
+       dif:"67 unidades · arquitetura Duda Porto · rooftop com piscina de borda infinita, wellness e coworking · Airbnb-friendly. Book, tabela e vídeo no Drive; planta do studio nesta ficha."},
+      {id:"swell", nome:"SWELL Ipanema All Suites", construtora:"SIG / RJZ Cyrela", bairro:"Ipanema", regiao:"Zona Sul", endereco:"Rua Farme de Amoedo, 16 — Ipanema",
+       tipo:"Studio e double studio", quartos:[0], metragem:"39,95 m² a 50,09 m² · double studio de 81,17 m²", preco:2132630, entrega:"junho/2029", status:"Lançamento", feat:true,
+       img:"assets/6d0b0c9df6af.jpg", imgAlt:"Fachada do SWELL Ipanema All Suites com a praia de Ipanema ao fundo", fotoTag:"Render oficial do empreendimento", material:"https://linktr.ee/materialsigcorretor",
+       dif:"74 unidades · 80 m da praia · design Thiago Bernardes · rooftop com piscina de borda infinita · formato short-stay. Preço conferido na Tabela SWELL Dez/26, válida para 12/2026: a partir do studio 708, de 39,95 m². Habite-se previsto para jun/2029. Book e vídeo no Drive."},
+      {id:"parque", nome:"Parque Studios", construtora:null, bairro:"Ipanema", regiao:"Zona Sul", endereco:"Rua Visconde de Pirajá — Ipanema",
+       tipo:"Studio, loft e double studio", quartos:[0], metragem:"35,27 m² a 66,05 m²", preco:1703197.4, entrega:"março/2029", status:null, feat:true,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Vista aérea da praia de Ipanema e do Arpoador", fotoTag:"Foto do bairro", material:null,
+       dif:"Gestão digital Lobie · rooftop com piscina e vista para o Cristo · short-stay. Preço conferido na Tabela de Vendas Dezembro/2026 (validade 01/12/2026 a 05/01/2027): a partir da un. U-0201, de 40,70 m², disponível. Book, plantas e fotos do decorado no Drive."},
+      {id:"iconyc", nome:"Iconyc by Yoo", construtora:null, bairro:"Botafogo", regiao:"Zona Sul", endereco:"Rua Mena Barreto — Botafogo",
+       tipo:"2 e 3 quartos", quartos:[2,3], metragem:"76 m² (2q c/ suíte) e 95 m² (3q)", preco:1635000, entrega:null, status:null, feat:true,
+       img:"assets/e9ce0862f157.jpg", imgAlt:"Sala de estar do Iconyc by Yoo em Botafogo, com vista para o Pão de Açúcar", fotoTag:"Imagem do empreendimento", material:null,
+       dif:"Design assinado pelo estúdio Yoo · varandão gourmet · piscina de 25 m. Preço do 2 quartos conferido nas fontes — conferir a vigência da tabela. Book e ficha técnica no Drive."},
+      {id:"soul-cinco", nome:"Soul Rio Cinco de Julho 154", construtora:"Monza INC", bairro:"Copacabana", regiao:"Zona Sul", endereco:"Rua Cinco de Julho, 154 — Copacabana",
+       tipo:"Studio, double suíte, garden e cobertura", quartos:[0,"cob"], metragem:null, preco:null, entrega:null, status:null, feat:true,
+       img:"assets/62e670582dce.jpg", imgAlt:"Calçadão e praia de Copacabana", fotoTag:"Foto do bairro", material:null,
+       dif:"81 unidades · skypool · lavanderia · Pet Care. Linha Soul Rio Stay, para morar ou investir em locação."},
+      {id:"soul-alberto", nome:"Soul Rio Alberto de Campos 130", construtora:"Monza / RJDI", bairro:"Ipanema", regiao:"Zona Sul", endereco:"Rua Alberto de Campos, 130 — Ipanema",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Vista aérea da praia de Ipanema", fotoTag:"Foto do bairro", material:null,
+       dif:"Empreendimento da linha Soul Rio em Ipanema. Ficha completa a confirmar — pasta do Drive em catalogação."},
+      {id:"soul-barata", nome:"Soul Rio Barata Ribeiro 573", construtora:"Monza / RJDI", bairro:"Copacabana", regiao:"Zona Sul", endereco:"Rua Barata Ribeiro, 573 — Copacabana",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/62e670582dce.jpg", imgAlt:"Praia e calçadão de Copacabana", fotoTag:"Foto do bairro", material:null,
+       dif:"Linha Soul Rio em Copacabana. Tipologia, metragem e preço a confirmar no material da incorporadora."},
+      {id:"soul-felipe", nome:"Soul Rio Felipe de Oliveira", construtora:"Monza / RJDI", bairro:"Copacabana", regiao:"Zona Sul", endereco:"Rua Felipe de Oliveira — Copacabana",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/62e670582dce.jpg", imgAlt:"Orla de Copacabana, no Rio de Janeiro", fotoTag:"Foto do bairro", material:null,
+       dif:"Linha Soul Rio em Copacabana. Ficha completa a confirmar."},
+      {id:"soul-januaria", nome:"Soul Rio Princesa Januária 34", construtora:"Monza / RJDI", bairro:"Flamengo", regiao:"Zona Sul", endereco:"Rua Princesa Januária, 34 — Flamengo",
+       tipo:"1 e 2 quartos e up garden", quartos:[1,2], metragem:"36,00 m² a 78,36 m²", preco:828600, entrega:"agosto/2028", status:null, feat:false,
+       img:"assets/5395bfd1fec5.jpg", imgAlt:"Praia e Aterro do Flamengo, com o Pão de Açúcar ao fundo", fotoTag:"Foto do bairro", material:null,
+       dif:"Preço conferido na tabela de lançamento dez/26: a partir da un. 207 (1 quarto, 38,10 m²). Conclusão da obra prevista para ago/2028. Book, tabela e disponibilidade no Drive."},
+      {id:"soul-gago", nome:"Soul Rio Gago Coutinho 53", construtora:"Monza / RJDI", bairro:"Laranjeiras", regiao:"Zona Sul", endereco:"Rua Gago Coutinho, 53 — Laranjeiras",
+       tipo:"Studio e studio casa", quartos:[0], metragem:"31,56 m² a 40,16 m²", preco:686500, entrega:"dezembro/2028", status:null, feat:false,
+       img:"assets/5395bfd1fec5.jpg", imgAlt:"Vista do Aterro do Flamengo e da Baía de Guanabara", fotoTag:"Foto da região", material:null,
+       dif:"Preço conferido na tabela de vendas dez/26: a partir da un. 205 (studio, 31,66 m²). Conclusão da obra prevista para dez/2028. Tabela e caderno de imagens no Drive."},
+      {id:"soul-barao", nome:"Soul Rio Barão de Icaraí 30", construtora:"Monza / RJDI", bairro:"Flamengo", regiao:"Zona Sul", endereco:"Rua Barão de Icaraí, 30 — Flamengo",
+       tipo:"Studio, studio plus, studio garden, double e double plus", quartos:[0], metragem:"33,66 m² a 78,54 m²", preco:766800, entrega:"fevereiro/2029", status:null, feat:false,
+       img:"assets/5395bfd1fec5.jpg", imgAlt:"Aterro do Flamengo, no Rio de Janeiro", fotoTag:"Foto do bairro", material:null,
+       dif:"Preço conferido na tabela de lançamento dez/26, no valor promocional com 5% de desconto: a partir da un. 201 (Studio Plus, 41,37 m²). Conclusão da obra prevista para fev/2029. Book, tabela e masterplan do rooftop no Drive."},
+      {id:"arti", nome:"ARTI Leblon", construtora:"SIG", bairro:"Leblon", regiao:"Zona Sul", endereco:"Rua General Artigas, 119 — Leblon",
+       tipo:"Studio, 1 quarto e cobertura linear", quartos:[0,1,"cob"], metragem:"36,13 m² a 65,01 m²", preco:2210816, entrega:"outubro/2028", status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla do Leblon, no Rio de Janeiro", fotoTag:"Foto do bairro", material:"https://linktr.ee/materialsigcorretor",
+       dif:"Preço conferido na Tabela ARTI Dez/26, válida para dezembro/2026: a partir do studio 205, de 36,13 m². Habite-se previsto para out/2028. Book e tour virtual no Drive."},
+      {id:"on-the-sea", nome:"On The Sea Arpoador", construtora:"RJZ Cyrela / SIG", bairro:"Arpoador", regiao:"Zona Sul", endereco:"Rua Francisco Otaviano, 59 — Arpoador",
+       tipo:"Double suítes, garden e coberturas dúplex", quartos:[], metragem:"72 m² a 187 m²", preco:null, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Vista aérea do Arpoador e da praia de Ipanema", fotoTag:"Foto do bairro", material:null,
+       dif:"60 unidades · double suítes de 72 m² e 95 m², garden de 114 m² e coberturas dúplex de 148 m² a 187 m² · piscina climatizada de 25 m e conceito de hotel com recepção bilíngue 24h. Ficha técnica e 63 imagens no Drive; preço a confirmar na tabela."},
+      {id:"modo", nome:"MO.dO Botafogo", construtora:null, bairro:"Botafogo", regiao:"Zona Sul", endereco:"Rua Voluntários da Pátria, 117 — Botafogo",
+       tipo:"Garden sala/suíte e unidades com 2 ou 3 studios", quartos:[], metragem:"69,49 m² a 99,21 m²", preco:1305600, entrega:"julho/2028", status:null, feat:false,
+       img:"assets/929a36fbf99e.jpg", imgAlt:"Enseada de Botafogo com o Pão de Açúcar ao fundo", fotoTag:"Foto do bairro", material:null,
+       dif:"Preço conferido na Tabela MO.dO Botafogo dez/26: a partir da un. 101 (garden sala/suíte, 77,45 m²), com chaves em jul/2028. Book e tabela no Drive."},
+      {id:"raro", nome:"Raro Botafogo", construtora:null, bairro:"Botafogo", regiao:"Zona Sul", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/929a36fbf99e.jpg", imgAlt:"Vista da enseada de Botafogo e do Pão de Açúcar", fotoTag:"Foto do bairro", material:null,
+       dif:"35 imagens, vídeos e tabela de vendas no Drive. Tipologia e preço a confirmar na tabela."},
+      {id:"be-paul", nome:"Be In Rio Paul Redfern", construtora:"Be In Rio", bairro:"Ipanema", regiao:"Zona Sul", endereco:"Rua Paul Redfern, 40 — Ipanema",
+       tipo:"Studio e double suíte", quartos:[0], metragem:"41,18 m² (studio) e 83,80 m² (double suíte)", preco:1647200, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Praia de Ipanema, no Rio de Janeiro", fotoTag:"Foto do bairro", material:null,
+       dif:"Valor de tabela do studio de 41,18 m² no estudo do investidor da incorporadora (Drive): R$ 1.647.200; double suíte de 83,80 m² a R$ 2.849.200. 18 imagens, tabela e ficha técnica no Drive."},
+      {id:"be-arpoador", nome:"Be In Rio Arpoador", construtora:"Be In Rio", bairro:"Arpoador", regiao:"Zona Sul", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Pedra do Arpoador e praia de Ipanema", fotoTag:"Foto do bairro", material:null,
+       dif:"Material no Drive (PDF e itens catalogados). Ficha completa a confirmar."},
+      {id:"fevereiro", nome:"Fevereiro Botafogo Living", construtora:"APORTE", bairro:"Botafogo", regiao:"Zona Sul", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/929a36fbf99e.jpg", imgAlt:"Enseada de Botafogo, no Rio de Janeiro", fotoTag:"Foto do bairro", material:"https://linktr.ee/fevereiro.living",
+       dif:"Material via Linktree da incorporadora. Tipologia, metragem e preço a confirmar."},
+      {id:"oka", nome:"OKA Residence Lagoa", construtora:"Cyrela / RJZ", bairro:"Lagoa", regiao:"Zona Sul", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/c0f6349da52d.jpg", imgAlt:"Lagoa Rodrigo de Freitas com o Morro Dois Irmãos ao fundo", fotoTag:"Foto do bairro", material:"https://linktr.ee/Salazar_Coordenador",
+       dif:"Material via Linktree e tabelas Cyrela. Ficha completa a confirmar na tabela vigente."},
+      {id:"onlife", nome:"Onlife Flamengo", construtora:"Calçada", bairro:"Flamengo", regiao:"Zona Sul", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/5395bfd1fec5.jpg", imgAlt:"Praia do Flamengo e Baía de Guanabara", fotoTag:"Foto do bairro", material:"https://linktr.ee/corretoramarycastilho23",
+       dif:"Material via Linktree da Calçada. Tipologia, metragem e preço a confirmar."},
+      {id:"gera-gavea", nome:"Gera Gávea", construtora:null, bairro:"Gávea", regiao:"Zona Sul", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/c0f6349da52d.jpg", imgAlt:"Vista da Lagoa Rodrigo de Freitas e da Gávea", fotoTag:"Foto da região", material:null,
+       dif:"Identificado em grupo de WhatsApp das incorporadoras; material a baixar. Ficha a confirmar."},
+      {id:"jardim", nome:"Jardim da Barra", construtora:"Calçada", bairro:"Barra da Tijuca", regiao:"Barra/Recreio", endereco:"Estrada Coronel Pedro Correa, s/nº — em frente ao Cidade Jardim",
+       tipo:"2 e 3 quartos com suíte e cobertura duplex", quartos:[2,3,4,"cob"], metragem:"60,99 m² a 73,63 m² · cobertura duplex de 154,40 m²", preco:703900, entrega:"janeiro/2027", status:null, feat:true,
+       img:"assets/b325c63a07f2.jpg", imgAlt:"Portaria e torre do condomínio clube Jardim da Barra, na Barra da Tijuca", fotoTag:"Render oficial do empreendimento", material:"https://linktr.ee/corretoramarycastilho23",
+       dif:"Condomínio clube · 1 vaga (cobertura com 2 vagas) · lazer de 4.300 m² · ato de 20% + 80% financiado. Preço conferido na Tabela Jardim da Barra Dez/26 promocional: a partir da un. 1311 do Bloco 2 (2 quartos, 60,99 m²). Tabela e book no Drive."},
+      {id:"murano", nome:"Murano Residencial", construtora:null, bairro:"Barra Olímpica", regiao:"Barra/Recreio", endereco:"Estrada dos Bandeirantes — Barra Olímpica",
+       tipo:"2 e 3 quartos com suíte", quartos:[2,3], metragem:"53,58 m² a 66,30 m²", preco:429760, entrega:"julho/2027", status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Vista aérea da praia da Barra da Tijuca", fotoTag:"Foto da região", material:null,
+       dif:"Varanda com fechamento de vidro · rooftop com piscina de borda infinita · 500 unidades em 3 blocos. Preço conferido nas Tabelas Murano Dez/26 (blocos 1, 2 e 3): a partir da un. 708 do Bloco 2 (2 quartos, 53,58 m²)."},
+      {id:"green-park", nome:"Green Park Barra / Green View", construtora:"Opportunity / OPP", bairro:"Barra da Tijuca", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Orla da Barra da Tijuca com prédios residenciais", fotoTag:"Foto do bairro", material:"https://drive.google.com/drive/folders/1zteW-XusZDaeWE8sdoTPc9Hj66MSUno-",
+       dif:"68 imagens no Drive do grupo Opportunity. Ficha completa a confirmar."},
+      {id:"all", nome:"All Jardim Oceânico", construtora:"Opportunity / OPP", bairro:"Jardim Oceânico (Barra)", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Vista aérea da orla da Barra da Tijuca", fotoTag:"Foto do bairro", material:"https://drive.google.com/drive/folders/11BemrqBYDM3XTAxImt8Sm6OJSkG3RMj-",
+       dif:"Pasta do Drive do grupo a conferir. Tipologia, metragem e preço a confirmar."},
+      {id:"on-resort", nome:"ON Resort Cidade Jardim", construtora:"Cyrela / RJZ", bairro:"Cidade Jardim (Barra)", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Praia e skyline da Barra da Tijuca", fotoTag:"Foto do bairro", material:"https://linktr.ee/Salazar_Coordenador",
+       dif:"Material via Linktree e tabelas Cyrela. Ficha completa a confirmar."},
+      {id:"reserva-jardim", nome:"Reserva Jardim Cidade Jardim", construtora:"Cyrela / RJZ", bairro:"Cidade Jardim (Barra)", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Orla da Barra da Tijuca, no Rio de Janeiro", fotoTag:"Foto do bairro", material:"https://linktr.ee/Salazar_Coordenador",
+       dif:"Material via Linktree e tabelas Cyrela. Ficha completa a confirmar."},
+      {id:"sensia", nome:"Sensia Barra", construtora:"MRV Sensia", bairro:"Barra da Tijuca", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Praia da Barra da Tijuca", fotoTag:"Foto do bairro", material:"https://linktr.ee/sensiabarra",
+       dif:"Material via Linktree da Sensia. Tipologia, metragem e preço a confirmar."},
+      {id:"lanai", nome:"Lanai", construtora:"Calçada", bairro:"Recreio — Pontal Oceânico", regiao:"Barra/Recreio", endereco:null,
+       tipo:"2 e 3 quartos com suíte e gardens", quartos:[2,3], metragem:"52,71 m² a 113 m²", preco:494900, entrega:"abril/2029", status:null, feat:false,
+       img:"assets/48b44534d9ba.jpg", imgAlt:"Vista aérea da praia do Recreio dos Bandeirantes", fotoTag:"Foto do bairro", material:"https://linktr.ee/corretoramarycastilho23",
+       dif:"Preço conferido na Tabela Lanai Dez/26 promocional: a partir da un. 504 (2 quartos com suíte, 52,71 m²). Conclusão da obra prevista para abr/2029. Tabela, ficha técnica e fotos do decorado no Drive."},
+      {id:"feel", nome:"Feel Pontal Oceânico - Sun", construtora:null, bairro:"Recreio — Pontal Oceânico", regiao:"Barra/Recreio", endereco:null,
+       tipo:"Studio, studio garden e studio cobertura", quartos:[0,"cob"], metragem:"30,43 m² a 83,06 m²", preco:287040, entrega:null, status:null, feat:false,
+       img:"assets/48b44534d9ba.jpg", imgAlt:"Orla do Recreio dos Bandeirantes com a Pedra do Pontal", fotoTag:"Foto do bairro", material:null,
+       dif:"Preço conferido na Tabela Feel Sun Dez/26: a partir da un. 316 do Bloco 4 (studio, 30,43 m²). Imagens, vídeos, tabela e material no Drive."},
+      {id:"peninsula-collection", nome:"Península Collection (Grand Thai, Singular)", construtora:null, bairro:"Península (Barra)", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Vista da Barra da Tijuca e suas lagoas", fotoTag:"Foto da região", material:null,
+       dif:"54 imagens e 6 PDFs no Drive. Tipologias e preços a confirmar."},
+      {id:"endless", nome:"Endless Península / Endless by Edsa", construtora:null, bairro:"Península (Barra)", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Skyline da Barra da Tijuca", fotoTag:"Foto da região", material:null,
+       dif:"86 imagens, vídeos, books e tabelas no Drive. Confirmar se é um único empreendimento."},
+      {id:"in-the-park", nome:"In The Park Cidade Jardim", construtora:null, bairro:"Cidade Jardim (Barra)", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:"32 m² a 65 m²", preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Bairro Cidade Jardim, na Barra da Tijuca", fotoTag:"Foto da região", material:null,
+       dif:"46 imagens, vídeos e tabela no Drive. Tipologia e preço a confirmar."},
+      {id:"barra-home", nome:"Barra Home Design", construtora:null, bairro:"Barra da Tijuca", regiao:"Barra/Recreio", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Orla da Barra da Tijuca", fotoTag:"Foto do bairro", material:null,
+       dif:"Book e plantas no Drive. Ficha completa a confirmar."},
+      {id:"way", nome:"Way Barra Bonita", construtora:null, bairro:"Barra da Tijuca", regiao:"Barra/Recreio", endereco:null,
+       tipo:"2 quartos (garden e cobertura)", quartos:[2,"cob"], metragem:"64,21 m² a 127,23 m²", preco:476354, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Praia da Barra da Tijuca, no Rio de Janeiro", fotoTag:"Foto do bairro", material:null,
+       dif:"Preço conferido na Tabela Way Dez/26: a partir da un. 301 do Bloco 5 (2 quartos, 64,21 m²). Pasta do Drive em catalogação."}
+,
+      {id:"q-studios", nome:"Q Studios", construtora:"Canopus", bairro:"Centro", regiao:"Centro", endereco:"Rua Quitanda, 23 — Centro",
+       tipo:"Studio", quartos:[0], metragem:"30,31 m² a 38,31 m²", preco:370085.98, entrega:"dezembro/2029", status:"Lançamento", feat:true,
+       img:"assets/1f7d30026616.jpg", imgAlt:"Cinelândia e o Theatro Municipal, no Centro do Rio de Janeiro", fotoTag:"Foto do bairro", material:"https://linktr.ee/canopusconstrutora",
+       dif:"344 unidades em torre única de 24 pavimentos · lazer com piscina, coworking, fitness e lounge rooftop. Preço conferido na tabela de lançamento dez/2026 da Canopus: a partir do Apto 1014, de 30,52 m². Previsão de entrega em 31/12/2029. Book e perspectivas no Drive."},
+      {id:"soul-fatima", nome:"Soul Rio Bairro de Fátima", construtora:"Monza / RJDI", bairro:"Centro", regiao:"Centro", endereco:"Rua N. Sra. de Fátima, 63 — Centro",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/1f7d30026616.jpg", imgAlt:"Avenida Rio Branco e Cinelândia, no Centro do Rio", fotoTag:"Foto do bairro", material:null,
+       dif:"Linha Soul Rio no Centro. Ficha completa a confirmar — pasta do Drive em catalogação."},
+      {id:"cury-porto", nome:"Cury Porto / Centro", construtora:"Cury", bairro:"Porto / Centro", regiao:"Centro", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/1f7d30026616.jpg", imgAlt:"Centro histórico do Rio de Janeiro", fotoTag:"Foto do bairro", material:null,
+       dif:"Nome exato do empreendimento a confirmar. Tabelas dez/2026 e kit de divulgação no Drive."},
+      {id:"ipa", nome:"IPA Studios Design", construtora:"SIG", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:"Studios (pelo nome)", quartos:[0], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla da Zona Sul do Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:"https://linktr.ee/materialsigcorretor",
+       dif:"Material via Linktree da SIG a baixar. Bairro e ficha a confirmar."},
+      {id:"canto-mar", nome:"Canto Mar", construtora:"Gafisa", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Orla da Barra da Tijuca e do Recreio", fotoTag:"Foto ilustrativa do Rio", material:"https://linktr.ee/gafisaparceriasrj",
+       dif:"Material via Linktree da Gafisa a baixar. Bairro e ficha a confirmar — sem dado estimado."},
+      {id:"canto-rio", nome:"Canto Rio", construtora:"Gafisa", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/48b44534d9ba.jpg", imgAlt:"Praia do Recreio dos Bandeirantes, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:"https://linktr.ee/gafisaparceriasrj",
+       dif:"Material via Linktree da Gafisa a baixar. Bairro e ficha a confirmar."},
+      {id:"kauai", nome:"Kauai", construtora:"Calçada", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/48b44534d9ba.jpg", imgAlt:"Orla do Recreio dos Bandeirantes", fotoTag:"Foto ilustrativa do Rio", material:"https://linktr.ee/corretoramarycastilho23",
+       dif:"Material via Linktree da Calçada a baixar. Bairro e ficha a confirmar."},
+      {id:"brasil-surfe", nome:"Brasil Surfe Clube", construtora:"Opportunity / OPP", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Praia da Barra da Tijuca", fotoTag:"Foto ilustrativa do Rio", material:"https://drive.google.com/drive/folders/14a1vGvCwfS7BUbjsmkoOFIeHpG8YApdZ",
+       dif:"Pasta do Drive do grupo a conferir. Bairro e ficha a confirmar."},
+      {id:"opp-tijuca", nome:"Opportunity Tijuca", construtora:"Opportunity / OPP", bairro:"Tijuca", regiao:"Zona Norte", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/1f7d30026616.jpg", imgAlt:"Vista urbana do Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:"https://drive.google.com/drive/folders/11PVuz_JLi7ayDSqP-aLX4e48EYZuJWUP",
+       dif:"Nome exato do empreendimento a confirmar. Pasta do Drive do grupo a conferir."},
+      {id:"hotel-gloria", nome:"Hotel Glória", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/5395bfd1fec5.jpg", imgAlt:"Baía de Guanabara, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Mencionado em grupo das incorporadoras; sem material coletado. Ficha a confirmar."},
+      {id:"torre-alma", nome:"Torre Alma / Pura", construtora:"Artefacto", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla do Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:"https://linktr.ee/puraporartefacto",
+       dif:"Material via Linktree da Artefacto a baixar. Bairro e ficha a confirmar."},
+      {id:"orla", nome:"Orla Bothanica", construtora:null, bairro:"Recreio dos Bandeirantes", regiao:"Barra/Recreio", endereco:"Rua Nicette Bruno, 50 — Recreio dos Bandeirantes",
+       tipo:null, quartos:[], metragem:"180,03 m² a 263,17 m²", preco:801585.06, entrega:null, status:null, feat:false,
+       img:"assets/48b44534d9ba.jpg", imgAlt:"Praia do Recreio dos Bandeirantes, no Rio de Janeiro", fotoTag:"Foto do bairro", material:null,
+       dif:"Pré-lançamento: preço conferido na tabela set/26 de pré-lançamento (unidades Cartagena), valor promocional a partir da un. 69, de 180,18 m². Identificado em grupo de WhatsApp das incorporadoras."},
+      {id:"safira", nome:"Safira (Gonçalves Dias)", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/1f7d30026616.jpg", imgAlt:"Centro do Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Identificado nos grupos de WhatsApp; sem link visível. Ficha a confirmar."},
+      {id:"riio", nome:"Riio by Piero Lissoni", construtora:"Tegra", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla da Zona Sul do Rio", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Design Piero Lissoni. 114 imagens, 8 vídeos e 9 PDFs no Drive. Bairro e ficha a confirmar."},
+      {id:"arte-jardim", nome:"Arte Jardim", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Vista da Barra da Tijuca", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Imagens, vídeos e PDFs no Drive. Bairro e ficha a confirmar."},
+      {id:"frames", nome:"Frames / Brise / Wings / Duo / Noir / Noir Plus / Wide / Etehe", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla do Rio de Janeiro ao entardecer", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Coleção de pastas EMPREENDIMENTOS no Drive — confirmar cada empreendimento individualmente antes de divulgar."},
+      {id:"gaea", nome:"Gaea", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Praia da Barra da Tijuca", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"claris", nome:"Claris", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla da Zona Sul do Rio", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"east-side", nome:"East Side Harmony", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/1f7d30026616.jpg", imgAlt:"Vista urbana do Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"atlantico", nome:"Atlântico Golf", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Lagoas e orla da Barra da Tijuca", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"oceana", nome:"Oceana Golf", construtora:null, bairro:"Barra da Tijuca", regiao:"Barra/Recreio", endereco:null,
+       tipo:"Apartamentos", quartos:[], metragem:"194,32 m² a 268,40 m²", preco:5033557, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Orla da Barra da Tijuca e do Recreio", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Preço conferido na Tabela Oceana nº 12/2026, válida até 31/12/2026: a partir do ap. 1602 do Oceana 1000, de 194,32 m². Books e tabelas no Drive."},
+      {id:"atto", nome:"Atto Design by Pininfarina", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla do Leblon, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Design Pininfarina. Pasta no Drive; bairro e ficha a confirmar."},
+      {id:"wave", nome:"Wave by Yoo", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Praia da Barra da Tijuca", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Design Yoo. Pasta no Drive; bairro e ficha a confirmar."},
+      {id:"pontall", nome:"Pontall Private Club Houses", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:"Lotes em clube privativo", quartos:[], metragem:"180 m² a 377 m² (lotes)", preco:685900, entrega:null, status:null, feat:false,
+       img:"assets/48b44534d9ba.jpg", imgAlt:"Praia do Recreio dos Bandeirantes", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Preço conferido na Tabela Pontall Dez/2026: lotes a partir do lote 18, de 180 m². Tabela e disponibilidade no Drive."},
+      {id:"kronos", nome:"Kronos", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/1f7d30026616.jpg", imgAlt:"Centro do Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"coupe", nome:"Coupé Tower", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla da Zona Sul do Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"vie", nome:"Vie", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Vista aérea da Barra da Tijuca", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"mudra", nome:"Mudrá", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Praia do Leblon, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"tie", nome:"Tiê e Ornato", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/1f7d30026616.jpg", imgAlt:"Vista urbana do Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"sansa", nome:"Sansa Living", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/38437f1bcd33.jpg", imgAlt:"Orla da Barra da Tijuca", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"cyano", nome:"Cyano", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/48b44534d9ba.jpg", imgAlt:"Praia do Recreio dos Bandeirantes", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pasta no Drive; ficha a confirmar no inventário."},
+      {id:"ilha-stay", nome:"Ilha Stay", construtora:"Riva", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/5395bfd1fec5.jpg", imgAlt:"Baía de Guanabara, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Convenção em PDF e vídeo no Drive. Bairro e ficha a confirmar."},
+      {id:"armani", nome:"Armani / Breitling / Bvlgari", construtora:null, bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/d82a96a172c1.jpg", imgAlt:"Orla do Leblon, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Pastas por metragem no Drive — confirmar do que se trata cada uma antes de divulgar."},
+      {id:"arete", nome:"Aretê Búzios", construtora:null, bairro:"Búzios (fora do Rio)", regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/48b44534d9ba.jpg", imgAlt:"Praia do litoral fluminense", fotoTag:"Foto ilustrativa", material:null,
+       dif:"23 imagens, tabelas e disponibilidade no Drive. Confirmar se entra no catálogo do Rio."},
+      {id:"be-nascimento", nome:"Be In Rio Nascimento Silva 45 e 387", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:"Rua Nascimento Silva, 45 e 387",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Praia de Ipanema, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome da rua — confirmar. Material via Linktree/grupo."},
+      {id:"be-jaguaripe", nome:"Be In Rio Barão de Jaguaripe 225 e 404", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:"Rua Barão de Jaguaripe, 225 e 404",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Orla de Ipanema, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome da rua — confirmar. Material via Linktree/grupo."},
+      {id:"be-praia-copa", nome:"Be In Rio Praia Copacabana", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/62e670582dce.jpg", imgAlt:"Praia de Copacabana, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome — confirmar. Material via Linktree/grupo."},
+      {id:"be-pompeu", nome:"Be In Rio Pompeu Loureiro", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:"Rua Pompeu Loureiro",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/62e670582dce.jpg", imgAlt:"Calçadão de Copacabana", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome da rua — confirmar. Material via Linktree/grupo."},
+      {id:"be-prudente", nome:"Be In Rio Prudente 589 e 1356", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:"Rua Prudente de Morais, 589 e 1356",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Praia de Ipanema, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome da rua — confirmar. Material via Linktree/grupo."},
+      {id:"be-barao-torre", nome:"Be In Rio Barão da Torre", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:"Rua Barão da Torre",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Orla de Ipanema e do Leblon", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome da rua — confirmar. Material via Linktree/grupo."},
+      {id:"be-praia-ipanema", nome:"Be In Rio Praia Ipanema", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:null,
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/7a3ca61b24a3.jpg", imgAlt:"Praia de Ipanema, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome — confirmar. Material via Linktree/grupo."},
+      {id:"be-tonelero", nome:"Be In Rio Tonelero", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:"Rua Tonelero",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/62e670582dce.jpg", imgAlt:"Praia de Copacabana, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome da rua — confirmar. Material via Linktree/grupo."},
+      {id:"be-leopoldo", nome:"Be In Rio Leopoldo Miguez", construtora:"Be In Rio", bairro:null, regiao:"Outras regiões", endereco:"Rua Leopoldo Miguez",
+       tipo:null, quartos:[], metragem:null, preco:null, entrega:null, status:null, feat:false,
+       img:"assets/62e670582dce.jpg", imgAlt:"Orla de Copacabana, no Rio de Janeiro", fotoTag:"Foto ilustrativa do Rio", material:null,
+       dif:"Bairro só inferível pelo nome da rua — confirmar. Material via Linktree/grupo."}
+    ];
+
+    var WA_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.95-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.68.31-.23.25-.88.86-.88 2.13 0 1.27.93 2.5 1.06 2.67.13.17 1.83 2.8 4.44 3.92.62.27 1.1.43 1.48.55.62.2 1.19.17 1.64.1.5-.07 1.47-.6 1.79-1.28.31-.68.31-1.27.22-1.39-.09-.12-.23-.19-.48-.32"/></svg>';
+
+    function fmtPreco(v){ return "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:(v % 1 ? 2 : 0), maximumFractionDigits:2}); }
+    function waLink(p){
+      var msg = "Olá Thiago, tenho interesse no " + p.nome + ". Quero receber o material e agendar visita ao decorado.";
+      return "https://wa.me/" + WA_NUM + "?text=" + encodeURIComponent(msg);
+    }
+    function confTag(){ return '<span class="confirm">A confirmar</span>'; }
+    function valOr(v){ return v ? v : confTag(); }
+    function seoFor(p){
+      var t = "Apartamento";
+      if(p.quartos.length){
+        var nums = p.quartos.filter(function(q){return typeof q === "number";});
+        var hasCob = p.quartos.indexOf("cob") !== -1;
+        var hasStudio = nums.indexOf(0) !== -1;
+        var pos = nums.filter(function(q){return q > 0;});
+        if(hasStudio && pos.length) t = "Studio e apartamento " + pos.join(" e ") + (pos[pos.length-1] === 1 ? " quarto" : " quartos") + (hasCob ? " e cobertura" : "");
+        else if(hasStudio && hasCob) t = "Studio e cobertura";
+        else if(hasStudio) t = "Studio";
+        else if(pos.length) t = "Apartamento " + pos.join(" e ") + (pos[pos.length-1] === 1 ? " quarto" : " quartos") + (hasCob ? " e cobertura" : "");
+        else if(hasCob) t = "Cobertura";
+      } else if(p.tipo && p.tipo.toLowerCase().indexOf("studio") !== -1) t = "Studio";
+      var s = t + (p.bairro ? " em " + p.bairro : " no Rio de Janeiro");
+      if(p.preco) s += " a partir de " + fmtPreco(p.preco);
+      if(p.metragem) s += " · " + p.metragem;
+      s += " | " + (p.status === "Lançamento" ? "Lançamento " : "") + p.nome;
+      return s;
+    }
+
+    function cardHTML(p){
+      var price = p.preco
+        ? '<div class="from">A partir de</div><div class="val">' + fmtPreco(p.preco) + '</div>'
+        : '<div class="from">Preço</div>' + confTag();
+      var badges = "";
+      if(p.status === "Lançamento") badges += '<span class="badge">Lançamento</span>';
+      if(p.pendente) badges += '<span class="badge pos" style="background:var(--amber-ink)">Dados pendentes</span>';
+      return '<article class="card" data-open="' + p.id + '" tabindex="0" role="button" aria-label="Ver ficha de ' + p.nome + '">' +
+        '<div class="ph"><img src="' + p.img + '" alt="' + p.imgAlt + '" loading="lazy" />' + badges +
+          '<span class="foto-tag">' + p.fotoTag + '</span></div>' +
+        '<div class="body">' +
+          '<p class="loc">' + (p.bairro ? p.bairro : "Bairro a confirmar") + ' · ' + p.regiao + '</p>' +
+          '<h3>' + p.nome + '</h3>' +
+          '<p class="seo">' + seoFor(p) + '</p>' +
+          '<div class="specs"><span>Tipo: <b>' + (p.tipo ? p.tipo : 'a confirmar') + '</b></span><span>Metragem: <b>' + (p.metragem ? p.metragem : 'a confirmar') + '</b></span><span>Entrega: <b>' + (p.entrega ? p.entrega : 'a confirmar') + '</b></span></div>' +
+          '<div class="price">' + price + '</div>' +
+          '<a class="wa-btn" href="' + waLink(p) + '" target="_blank" rel="noopener">' + WA_SVG + 'Falar com o corretor no WhatsApp</a>' +
+        '</div></article>';
+    }
+
+    function renderFeatured(){
+      var list = PROPS.filter(function(p){return p.feat;});
+      document.getElementById("featuredGrid").innerHTML = list.map(cardHTML).join("");
+    }
+
+    var els = {};
+    function applyFilters(){
+      var q = els.q.value.trim().toLowerCase();
+      var reg = els.regiao.value, qt = els.quartos.value, pr = els.preco.value, st = els.status.value, sort = els.sort.value;
+      var list = PROPS.filter(function(p){
+        if(reg && p.regiao !== reg) return false;
+        if(st && p.status !== st) return false;
+        if(qt !== ""){
+          if(qt === "cob"){ if(p.quartos.indexOf("cob") === -1) return false; }
+          else if(p.quartos.indexOf(parseInt(qt,10)) === -1) return false;
+        }
+        if(pr){
+          if(!p.preco) return false;
+          var parts = pr.split("-"), lo = +parts[0], hi = +parts[1];
+          if(p.preco < lo || p.preco > hi) return false;
+        }
+        if(q){
+          var hay = (p.nome + " " + (p.bairro||"") + " " + p.regiao + " " + (p.construtora||"") + " " + (p.tipo||"") + " " + seoFor(p)).toLowerCase();
+          var stop = ["quarto","quartos","ate","até","na","no","de","do","da","rio","janeiro","milhao","milhões","milhoes","r$","um","uma"];
+          var terms = q.split(/\s+/).filter(function(t){return t.length > 1 && stop.indexOf(t) === -1;});
+          var ok = terms.every(function(t){ return hay.indexOf(t) !== -1 || hay.indexOf(t.replace(/s$/,"")) !== -1; });
+          if(!ok) return false;
+        }
+        return true;
+      });
+      if(sort === "menor") list.sort(function(a,b){ return (a.preco||Infinity) - (b.preco||Infinity); });
+      if(sort === "maior") list.sort(function(a,b){ return (b.preco||-1) - (a.preco||-1); });
+      if(sort === "nome") list.sort(function(a,b){ return a.nome.localeCompare(b.nome,"pt-BR"); });
+      document.getElementById("grid").innerHTML = list.map(cardHTML).join("");
+      document.getElementById("empty").style.display = list.length ? "none" : "block";
+      els.count.textContent = list.length + (list.length === 1 ? " imóvel" : " imóveis");
+    }
+
+    function renderTable(){
+      var tb = document.querySelector("#tbl tbody");
+      tb.innerHTML = PROPS.map(function(p){
+        return "<tr><td class='name' data-label='Empreendimento'>" + p.nome + "</td>" +
+          "<td data-label='Construtora'>" + valOr(p.construtora) + "</td>" +
+          "<td data-label='Bairro'>" + valOr(p.bairro) + "</td>" +
+          "<td data-label='Região'>" + p.regiao + "</td>" +
+          "<td data-label='Tipologias'>" + valOr(p.tipo) + "</td>" +
+          "<td data-label='Metragem'>" + valOr(p.metragem) + "</td>" +
+          "<td data-label='Preço a partir de'>" + (p.preco ? fmtPreco(p.preco) : confTag()) + "</td>" +
+          "<td data-label='Entrega'>" + valOr(p.entrega) + "</td>" +
+          "<td data-label='Status'>" + valOr(p.status) + "</td></tr>";
+      }).join("");
+    }
+
+    var modalBack = document.getElementById("modalBack"), modal = document.getElementById("modal");
+    function openModal(id){
+      var p = null;
+      for(var i=0;i<PROPS.length;i++) if(PROPS[i].id === id) p = PROPS[i];
+      if(!p) return;
+      modal.innerHTML =
+        '<div class="ph"><img src="' + p.img + '" alt="' + p.imgAlt + '" /><button class="x" id="modalX" aria-label="Fechar">×</button></div>' +
+        '<div class="inner">' +
+          '<p style="font-weight:700;color:var(--bronze);margin:0 0 4px">' + (p.bairro ? p.bairro : "Bairro a confirmar") + ' · ' + p.regiao + '</p>' +
+          '<h3>' + p.nome + '</h3><p class="seo">' + seoFor(p) + '</p>' +
+          '<p>' + p.dif + '</p>' +
+          '<dl class="ficha">' +
+            '<div><dt>Construtora</dt><dd>' + valOr(p.construtora) + '</dd></div>' +
+            '<div><dt>Status</dt><dd>' + valOr(p.status) + '</dd></div>' +
+            '<div><dt>Tipologias</dt><dd>' + valOr(p.tipo) + '</dd></div>' +
+            '<div><dt>Metragem</dt><dd>' + valOr(p.metragem) + '</dd></div>' +
+            '<div><dt>Preço a partir de</dt><dd>' + (p.preco ? fmtPreco(p.preco) : confTag()) + '</dd></div>' +
+            '<div><dt>Previsão de entrega</dt><dd>' + valOr(p.entrega) + '</dd></div>' +
+            '<div><dt>Endereço</dt><dd>' + valOr(p.endereco) + '</dd></div>' +
+            '<div><dt>Endereço do decorado</dt><dd>' + confTag() + '</dd></div>' +
+            '<div><dt>Foto do card</dt><dd>' + p.fotoTag + '</dd></div>' +
+            '<div><dt>Plantas</dt><dd>' + (p.planta ? 'Planta disponível nesta ficha (abaixo)' : confTag()) + '</dd></div>' +
+          '</dl>' +
+          (p.planta ? '<img src="' + p.planta + '" alt="Planta do studio do ' + p.nome + '" style="border:1px solid var(--line);border-radius:10px;margin-top:10px" loading="lazy" />' : '') +
+          (p.material ? '<a class="mat-link" href="' + p.material + '" target="_blank" rel="noopener">Material oficial da incorporadora (Linktree/Drive) ↗</a>' : '') +
+          '<a class="wa-btn" href="' + waLink(p) + '" target="_blank" rel="noopener">' + WA_SVG + 'Falar com o corretor no WhatsApp</a>' +
+          '<p class="note">Mensagem pronta: “Olá Thiago, tenho interesse no ' + p.nome + '. Quero receber o material e agendar visita ao decorado.” Campos marcados como A CONFIRMAR aguardam a tabela vigente da incorporadora.</p>' +
+        '</div>';
+      modalBack.classList.add("open");
+      document.getElementById("modalX").addEventListener("click", closeModal);
+      document.body.style.overflow = "hidden";
+    }
+    function closeModal(){ modalBack.classList.remove("open"); document.body.style.overflow = ""; }
+    modalBack.addEventListener("click", function(e){ if(e.target === modalBack) closeModal(); });
+    document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeModal(); });
+    document.addEventListener("click", function(e){
+      var c = e.target.closest("[data-open]");
+      if(c && !e.target.closest(".wa-btn")) openModal(c.getAttribute("data-open"));
+    });
+    document.addEventListener("keydown", function(e){
+      if(e.key === "Enter"){ var c = e.target.closest && e.target.closest("[data-open]"); if(c) openModal(c.getAttribute("data-open")); }
+    });
+
+    document.addEventListener("DOMContentLoaded", function(){
+      els = { q: document.getElementById("fQ"), regiao: document.getElementById("fRegiao"), quartos: document.getElementById("fQuartos"),
+              preco: document.getElementById("fPreco"), status: document.getElementById("fStatus"), sort: document.getElementById("fSort"),
+              count: document.getElementById("count") };
+      document.getElementById("statTotal").textContent = PROPS.length;
+      var incs = {};
+      PROPS.forEach(function(p){ if(p.construtora) incs[p.construtora] = 1; });
+      document.getElementById("statInc").textContent = Object.keys(incs).length;
+      document.getElementById("statPreco").textContent = PROPS.filter(function(p){return p.preco;}).length;
+      renderFeatured(); renderTable(); applyFilters();
+      ["input","change"].forEach(function(ev){
+        [els.q, els.regiao, els.quartos, els.preco, els.status, els.sort].forEach(function(el){ el.addEventListener(ev, applyFilters); });
+      });
+      document.getElementById("btnClear").addEventListener("click", function(){
+        els.q.value = ""; els.regiao.value = ""; els.quartos.value = ""; els.preco.value = ""; els.status.value = ""; els.sort.value = "destaque";
+        document.getElementById("heroQ").value = ""; applyFilters();
+      });
+      document.getElementById("heroSearch").addEventListener("submit", function(e){
+        e.preventDefault();
+        els.q.value = document.getElementById("heroQ").value;
+        applyFilters();
+        document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
+      });
+      var btnCopy = document.getElementById("btnCopy");
+      btnCopy.addEventListener("click", function(){
+        var txt = document.getElementById("bioText").innerText;
+        function done(){ btnCopy.textContent = "Texto copiado ✓"; btnCopy.classList.add("ok"); setTimeout(function(){ btnCopy.textContent = "Copiar texto da bio"; btnCopy.classList.remove("ok"); }, 2600); }
+        if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, done); }
+        else{
+          var ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select();
+          try{ document.execCommand("copy"); }catch(err){} document.body.removeChild(ta); done();
+        }
+      });
+    });
+    </script>
+  </body>
+</html>
