@@ -1,0 +1,25 @@
+name: Publicar catalogo
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair e publicar
+        run: |
+          set -e
+          rm -rf assets
+          unzip -o catalogo-github-novos-grupos.zip
+          test -f index.html
+          test -f og-catalogo.jpg
+          test -d assets
+          rm -f catalogo-github-novos-grupos.zip
+          rm -rf .github
+          sed -i 's#property="og:image" content="[^"]*"#property="og:image" content="https://lancamentoscarvalhoimoveis-sudo.github.io/catalogo-de-imoveis/og-catalogo.jpg"#' index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publicar catalogo 100 empreendimentos" || exit 0
+          git push
