@@ -1,0 +1,35 @@
+name: Publicar catalogo
+on: push
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair pacote
+        run: |
+          set -e
+          rm -rf assets
+          unzip -o catalogo-github-capas-atualizadas.zip
+          test -f index.html
+          test -f og-catalogo.jpg
+          test -d assets
+          rm -f catalogo-github-capas-atualizadas.zip
+          rm -rf .github __MACOSX
+          find . -name .DS_Store -delete
+          python3 - <<'PY'
+          import re, pathlib
+          p = pathlib.Path('index.html')
+          s = p.read_text(encoding='utf-8', errors='ignore')
+          url = 'https://lancamentoscarvalhoimoveis-sudo.github.io/catalogo-de-imoveis/og-catalogo.jpg'
+          s2 = re.sub(r'(<meta[^>]+property=["\']og:image["\'][^>]+content=["\'])[^"\']*(["\'])', r'\g<1>' + url + r'\g<2>', s, flags=re.I)
+          if s2 == s and 'og:image' not in s:
+              s2 = s.replace('</head>', '<meta property="og:image" content="' + url + '">\n</head>', 1)
+          p.write_text(s2, encoding='utf-8')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publicar catalogo capas atualizadas" || echo "Sem alteracoes"
+          git push
